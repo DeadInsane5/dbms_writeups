@@ -1,0 +1,45 @@
+0. create db
+0. create tables
+
+---
+
+1. insert
+2. update
+3. delete
+4. select (where)
+5. special operators -
+                      1. in
+                      2. between
+                      3. like (%, _)
+6. alias
+
+---
+
+7. order by
+8. aggregate -
+              1. count
+              2. sum
+              3. max
+              4. min
+              5. avg
+9. group by
+10. having
+11. joins - 
+              1. inner join
+              2. left join
+              3. right join
+              4. full outer join
+              5. self join
+12. union
+13. intersect
+14. minus
+15. nested
+16. views
+
+---
+
+1. Aggregate functions
+2. Arithmetic functions/Numeric functions
+3. Character functions / String functions
+4. Date functions
+

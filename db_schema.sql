@@ -1,3 +1,7 @@
+-- 0. Create database
+CREATE DATABASE IF NOT EXISTS ecommerce_db;
+USE ecommerce_db;
+
 -- 1. Table admin
 CREATE TABLE admin (
   admin_id  INT PRIMARY KEY AUTO_INCREMENT,
